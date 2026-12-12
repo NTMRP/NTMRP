@@ -108,6 +108,7 @@
 - Flags: FUN
   Commands:
   - tippy
+  - loadprototype # Goobstation
   - tip
 
 - Flags: SERVER
@@ -150,7 +151,6 @@
 - Flags: QUERY
   Commands:
   - uploadfile
-  - loadprototype
   - uploadfolder
 
 - Commands:
